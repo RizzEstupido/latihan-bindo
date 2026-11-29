@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Latihan Asas Bahasa Indonesia Kelas 9 SMPN 49</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f6fb;--sf:#fff;--tx:#14182b;--mu:#5a6179;--ac:#d62839;--ac2:#f2a900;--bd:#dadde9;--ok:#14a05a;--no:#d62839;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1222;--sf:#161d33;--tx:#ecf0fb;--mu:#9aa5c4;--ac:#ff6b7a;--ac2:#ffd166;--bd:#27304d;--no:#ff6b7a;--on:#2b0509;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1222;--sf:#161d33;--tx:#ecf0fb;--mu:#9aa5c4;--ac:#ff6b7a;--ac2:#ffd166;--bd:#27304d;--no:#ff6b7a;--on:#2b0509;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.55;padding-bottom:96px;transition:background .3s}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--ac2);outline-offset:2px}
+.mu{color:var(--mu)}
+.wrap{max-width:760px;margin:0 auto;padding:18px}
+header{display:flex;justify-content:space-between;align-items:center;max-width:760px;margin:0 auto;padding:14px 18px 0}
+.brand{font-weight:800;font-size:1.05rem}
+.tg{border:1px solid var(--bd);background:var(--sf);border-radius:99px;padding:8px 14px}
+h1{font-size:clamp(2rem,7.5vw,3.2rem);line-height:1.07;margin:.3em 0;font-weight:800;letter-spacing:-.02em}
+h2{font-size:1.6rem;margin:.2em 0}
+.hero{padding:26px 0 10px}
+.by{display:inline-flex;gap:10px;align-items:center;border:1px solid var(--bd);background:var(--sf);border-radius:99px;padding:6px 14px 6px 6px}
+.av{width:30px;height:30px;border-radius:50%;background:var(--ac);color:var(--on);display:grid;place-items:center;font-weight:800}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0}
+.stat{background:var(--sf);border:1px solid var(--bd);border-radius:18px;padding:14px}
+.stat b{display:block;font-size:1.6rem;color:var(--ac)}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.pc{text-align:left;background:var(--sf);border:1px solid var(--bd);border-radius:22px;padding:18px;transition:transform .2s,border-color .2s}
+.pc:hover{transform:translateY(-3px);border-color:var(--ac)}
+.pc .em{font-size:2rem}.pc b{display:block;font-size:1.15rem;margin-top:6px}
+nav{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:2px;background:var(--sf);border:1px solid var(--bd);border-radius:99px;padding:5px;box-shadow:0 8px 30px rgba(0,0,0,.18);z-index:5;max-width:calc(100vw - 16px)}
+nav button{border:0;background:none;border-radius:99px;padding:8px 11px;font-size:.85rem;display:flex;flex-direction:column;align-items:center;line-height:1.2}
+nav button.on{background:var(--ac);color:var(--on)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{border:1px solid var(--bd);background:var(--sf);border-radius:99px;padding:9px 15px}
+.chip:hover{background:var(--ac);color:var(--on);border-color:var(--ac)}
+details{background:var(--sf);border:1px solid var(--bd);border-radius:18px;margin:10px 0;padding:4px 16px}
+summary{cursor:pointer;font-weight:700;padding:12px 0;font-size:1.05rem}
+details ul{margin:0 0 12px;padding-left:20px}details li{margin:6px 0}
+.q{background:var(--sf);border:1px solid var(--bd);border-radius:22px;padding:20px}
+.bar{height:8px;background:var(--bd);border-radius:9px;overflow:hidden;margin-bottom:14px}
+.bar i{display:block;height:100%;background:var(--ac);transition:width .3s}
+.opt{display:block;width:100%;text-align:left;background:var(--bg);border:1.5px solid var(--bd);border-radius:14px;padding:13px 15px;margin:9px 0}
+.opt:hover{border-color:var(--ac)}
+.opt.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.no{background:var(--no);color:var(--on);border-color:var(--no)}
+.btn{background:var(--ac);color:var(--on);border:0;border-radius:99px;padding:12px 22px;font-weight:700;margin-top:10px}
+.btn.g{background:var(--sf);color:var(--tx);border:1px solid var(--bd)}
+.fc{perspective:1000px;height:clamp(230px,46vh,340px);margin:16px 0;cursor:pointer}
+.fi{position:relative;width:100%;height:100%;transition:transform .6s;transform-style:preserve-3d}
+.fc.flip .fi{transform:rotateY(180deg)}
+.fa{position:absolute;inset:0;backface-visibility:hidden;border-radius:24px;display:grid;place-items:center;text-align:center;padding:16px;overflow:auto;font-size:clamp(1.05rem,4.6vw,1.35rem);font-weight:700;background:var(--sf);border:2px solid var(--ac)}
+.fa.b{transform:rotateY(180deg);background:var(--ac);color:var(--on)}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.tm{height:10px;background:var(--bd);border-radius:9px;overflow:hidden;margin:10px 0}
+.tm i{display:block;height:100%;background:var(--ac2);animation:tm 8s linear forwards}
+@keyframes tm{from{width:100%}to{width:0}}
+.mg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
+.mg button{border:1.5px solid var(--bd);background:var(--sf);border-radius:14px;padding:13px 8px}
+.mg button.sel{border-color:var(--ac2);background:var(--ac2);color:#222}
+.mg button.done{background:var(--ok);color:#fff;border-color:var(--ok);pointer-events:none}
+.mg button.sh{animation:sk .35s}
+@keyframes sk{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.big{font-size:3rem;font-weight:800;color:var(--ac)}
+.ex{margin:12px 0;padding:12px 14px;border-radius:14px;border-left:5px solid;background:var(--bg);text-align:left}.ex.g{border-color:var(--ok)}.ex.r{border-color:var(--no)}
+.intro{position:fixed;inset:0;z-index:50;display:flex;overflow-y:auto;text-align:center;padding:24px;background:radial-gradient(circle at 30% 20%,var(--bd),var(--bg) 60%);transition:opacity .6s,transform .6s}
+.intro.out{opacity:0;transform:scale(1.15);pointer-events:none}
+.fl{position:absolute;font-size:2rem;opacity:.85;animation:fl 7s ease-in-out infinite alternate}
+@keyframes fl{to{transform:translate(18px,-34px) rotate(14deg)}}
+.it{font-size:clamp(2rem,9vw,3.6rem);font-weight:800;line-height:1.1;position:relative}
+.it span{display:inline-block;animation:rs .7s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes rs{from{opacity:0;transform:translateY(40px) scale(.6) rotate(-8deg)}}
+.ni{display:flex;gap:8px;margin-top:26px;background:var(--sf);padding:7px;border-radius:99px;box-shadow:0 0 0 2px var(--ac),0 0 34px color-mix(in srgb,var(--ac) 45%,transparent);animation:gl 2.4s ease-in-out infinite alternate;position:relative}
+@keyframes gl{to{box-shadow:0 0 0 2px var(--ac2),0 0 46px color-mix(in srgb,var(--ac2) 50%,transparent)}}
+.ni input{border:0;background:none;color:var(--tx);font:inherit;font-size:1.1rem;padding:10px 16px;min-width:0;flex:1;outline:0}
+.ni .btn{margin:0}
+@media(max-width:400px){nav button{padding:7px 7px;font-size:.7rem}.wrap{padding:14px}.stats{gap:6px}.stat{padding:10px;font-size:.75rem}.stat b{font-size:1.2rem}.mg{gap:8px}.mg button{font-size:.88rem;padding:11px 6px}.ni{flex-direction:column;border-radius:26px}.ni .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head>
+<body>
+<div class="intro" id="intro">
+<div style="position:relative;max-width:520px;width:100%;margin:auto"><div style="font-size:3rem">✍️📖</div><div class="it" id="it"></div><p class="mu">Latihan ASAS Bahasa Indonesia Kelas 9 menunggumu</p>
+<div class="ni"><input id="nm" maxlength="20" placeholder="Ketik namamu…" autocomplete="off" aria-label="Nama"><button class="btn" onclick="start()">Mulai 🚀</button></div></div></div>
+<header><div class="brand">📚 ASAS B.INDO 9</div><button class="tg" id="tg" onclick="theme()" aria-label="Ganti tema">🌙</button></header>
+<main class="wrap" id="app"></main>
+<nav id="nav"></nav>
+<script>
+const $=s=>document.querySelector(s),app=$('#app');
+const sh=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const T={b1:['🖼️','Teks Deskripsi'],b2:['🧾','Teks Prosedur'],b3:['🕰️','Teks Rekon']};
+let name='',P={q:0,g:0,k:[]},timer;
+try{P=Object.assign(P,JSON.parse(localStorage.getItem('asasb')||'{}'));$('#nm').value=localStorage.getItem('asasbn')||''}catch(e){}
+const save=()=>{try{localStorage.setItem('asasb',JSON.stringify(P))}catch(e){}};
+/* ===== DATA ===== */
+const R=[
+['b1','BAB I – Teks Deskripsi',[
+'<b>Teks deskripsi</b> menggambarkan objek (tempat, benda, orang) sehingga pembaca seolah melihat, mendengar, atau merasakannya. Strukturnya: <b>identifikasi</b> (pengenalan objek) dan <b>deskripsi bagian</b>.',
+'<b>Informasi dalam teks</b>: temukan jawaban apa, siapa, di mana, mengapa, dan bagaimana langsung dari bacaan.',
+'<b>Ide pokok</b> = gagasan utama paragraf, biasanya ada di kalimat utama. <b>Kalimat pendukung</b> = kalimat yang menjelaskan atau mengembangkan ide pokok.',
+'<b>Sudut pandang</b>: posisi penulis mengamati objek. <b>Objektif</b> = apa adanya; <b>subjektif</b> = menyertakan perasaan atau pendapat penulis (menurutku, kurasa).',
+'<b>Majas</b>: simile (perumpamaan: bagai, seperti), metafora (perbandingan langsung), personifikasi (benda bertingkah seperti manusia), hiperbola (berlebihan), ironi (menyindir dengan makna sebaliknya).',
+'<b>Kosakata daerah</b> berasal dari bahasa daerah (mis. sampeyan = kamu, Jawa). <b>Istilah asing</b> punya padanan Indonesia (download → unduh, update → pembaruan).',
+'<b>Konjungsi intrakalimat</b> = penghubung di dalam kalimat: dan, atau, tetapi, karena, sehingga, agar, meskipun, ketika.',
+'<b>Koherensi</b> = keterpaduan makna antarkalimat/antarparagraf sehingga bacaan runtut dan mudah dipahami.',
+'<b>Struktur esai</b>: <b>tesis</b> (pernyataan pendapat) → <b>argumentasi</b> (alasan dan bukti) → <b>penegasan ulang</b> (menegaskan kembali tesis).']],
+['b2','BAB II – Teks Prosedur',[
+'<b>Struktur teks prosedur</b>: tujuan → alat dan bahan → langkah-langkah (disusun berurutan dan runtut).',
+'<b>Mengubah petikan cerpen menjadi prosedur</b>: ambil kegiatan berurutan yang dilakukan tokoh, ubah jadi kalimat perintah, hapus dialog, perasaan, dan unsur cerita.',
+'<b>Prosedur TBM</b> (Taman Bacaan Masyarakat), contoh meminjam buku: mendaftar jadi anggota → mencari buku → mencatat peminjaman pada petugas → membaca → mengembalikan tepat waktu.',
+'<b>Infografis</b> = penyajian informasi lewat perpaduan gambar, data, dan teks singkat. Baca judul, ikon, angka, dan alur panahnya.',
+'<b>Kata kerja imperatif</b> = kata kerja perintah atau larangan: tuangkan, aduk, ambil, jangan sentuh.',
+'<b>Konjungsi temporal</b> = penghubung waktu: sebelum, setelah, kemudian, lalu, selanjutnya, ketika, sementara.',
+'<b>Kata teknis/istilah khusus</b> = kata yang dipakai pada bidang tertentu, mis. katalog (perpustakaan), marinasi (memasak).']],
+['b3','BAB III – Teks Rekon',[
+'<b>Teks rekon</b> menceritakan kembali pengalaman atau peristiwa masa lalu secara berurutan.',
+'<b>Struktur</b>: <b>orientasi</b> (pengenalan tokoh, waktu, tempat) → <b>urutan peristiwa</b> → <b>reorientasi</b> (penutup, komentar, kesimpulan).',
+'<b>Informasi teks rekon</b>: kenali unsur 5W+1H (apa, siapa, kapan, di mana, mengapa, bagaimana).',
+'<b>Fakta</b> = dapat dibuktikan kebenarannya. <b>Opini</b> = pendapat pribadi (menurut saya, sebaiknya, bagus sekali). <b>Asumsi</b> = dugaan yang belum terbukti (mungkin, barangkali, diduga).',
+'<b>Kata verba</b> = kata kerja (berkunjung, berlari, membaca, menulis).',
+'<b>Unsur kebahasaan</b>: kalimat bermakna lampau, verba tindakan, konjungsi temporal, dan keterangan waktu/tempat (kemarin, tadi pagi, keesokan harinya).']]];
+const Q=[
+['b1','Teks deskripsi bertujuan untuk…',['menggambarkan objek sehingga pembaca seolah melihat atau merasakannya','memerintahkan langkah-langkah','menceritakan kembali peristiwa lampau','mengajak pembaca membeli barang'],'Teks deskripsi melukiskan objek secara rinci lewat kata-kata.'],
+['b1','Struktur teks deskripsi adalah…',['identifikasi dan deskripsi bagian','tujuan, alat bahan, langkah','orientasi, peristiwa, reorientasi','tesis, argumentasi, penegasan ulang'],'Teks deskripsi terdiri atas identifikasi (pengenalan objek) dan deskripsi bagian. Pilihan lain adalah struktur prosedur, rekon, dan esai.'],
+['b1','Bacalah: “Pantai Pangandaran berpasir cokelat keemasan. Ombaknya tenang dan airnya jernih sehingga cocok untuk berenang.” Mengapa pantai itu cocok untuk berenang?',['Ombaknya tenang dan airnya jernih','Pasirnya cokelat keemasan','Letaknya dekat kota','Tiket masuknya murah'],'Informasi jawabannya ada pada kalimat kedua: ombak tenang dan air jernih.'],
+['b1','Bacalah: “Kampung Naga terkenal asri. Rumahnya seragam beratap ijuk. Jalan setapaknya tersusun batu. Sawah terasering mengelilingi kampung.” Ide pokok paragraf tersebut adalah…',['keasrian Kampung Naga','jalan setapak dari batu','sawah terasering','atap ijuk'],'Kalimat pertama adalah ide pokok; kalimat lain menjelaskan contoh keasriannya.'],
+['b1','Fungsi kalimat pendukung dalam paragraf adalah…',['menjelaskan atau mengembangkan ide pokok','menggantikan ide pokok','menutup cerita','memberi perintah'],'Kalimat pendukung memberi rincian, contoh, atau bukti bagi ide pokok.'],
+['b1','Kalimat “Menurutku, danau itu paling indah di dunia” menggunakan sudut pandang…',['subjektif, karena menyertakan perasaan penulis','objektif','netral','ilmiah'],'Kata “menurutku” menandakan pendapat pribadi, sehingga sudut pandangnya subjektif.'],
+['b1','“Wajahnya bagai bulan purnama” termasuk majas…',['simile (perumpamaan)','metafora','personifikasi','hiperbola'],'Simile membandingkan dua hal dengan kata pembanding seperti bagai, seperti, laksana.'],
+['b1','“Angin malam membelai wajahku” termasuk majas…',['personifikasi','hiperbola','ironi','litotes'],'Angin (benda mati) diberi sifat manusia, yaitu membelai.'],
+['b1','“Tangisnya membanjiri seluruh ruangan” termasuk majas…',['hiperbola','metafora','simile','personifikasi'],'Hiperbola melebih-lebihkan kenyataan.'],
+['b1','Kata “sampeyan” (artinya kamu) merupakan kosakata dari bahasa…',['Jawa','Sunda','Batak','Bugis'],'Sampeyan adalah kata sapaan dalam bahasa Jawa, jadi termasuk kosakata daerah.'],
+['b1','Padanan kata asing “download” dalam bahasa Indonesia adalah…',['unduh','unggah','simpan','salin'],'Download = unduh; upload = unggah.'],
+['b1','Kalimat “Ia tidak masuk sekolah … ia sakit.” dilengkapi konjungsi…',['karena','tetapi','agar','meskipun'],'Hubungan sebab-akibat menggunakan konjungsi karena.'],
+['b1','Kalimat “Rani rajin belajar … nilainya selalu baik.” dilengkapi konjungsi…',['sehingga','atau','meskipun','tetapi'],'Sehingga menyatakan akibat dari perbuatan Rani yang rajin belajar.'],
+['b1','Koherensi adalah…',['keterpaduan makna antarkalimat sehingga paragraf runtut','kesamaan bunyi akhir kalimat','banyaknya kata dalam paragraf','penggunaan majas'],'Koherensi berkaitan dengan hubungan makna yang padu dan logis.'],
+['b1','Urutan struktur esai yang benar adalah…',['tesis, argumentasi, penegasan ulang','argumentasi, tesis, penegasan ulang','penegasan ulang, tesis, argumentasi','orientasi, peristiwa, reorientasi'],'Esai dibuka tesis, dikembangkan argumentasi, lalu ditutup penegasan ulang.'],
+['b1','Bagian esai yang berisi pernyataan pendapat penulis tentang suatu isu adalah…',['tesis','argumentasi','penegasan ulang','orientasi'],'Tesis adalah pernyataan pendapat atau posisi penulis.'],
+['b2','Struktur teks prosedur adalah…',['tujuan, alat dan bahan, langkah-langkah','orientasi, peristiwa, reorientasi','identifikasi, deskripsi bagian','tesis, argumentasi, penegasan'],'Prosedur memuat tujuan, alat dan bahan, serta langkah-langkah.'],
+['b2','Langkah-langkah pada teks prosedur harus disusun…',['berurutan dan runtut','acak','sesuai selera','dari kesimpulan ke awal'],'Urutan menentukan keberhasilan, jadi langkah harus runtut.'],
+['b2','Saat mengubah petikan cerpen menjadi teks prosedur, bagian yang dihilangkan adalah…',['dialog, perasaan, dan unsur cerita tokoh','kegiatan yang berurutan','alat dan bahan','kata kerja'],'Prosedur hanya memuat tindakan dan langkah, bukan unsur cerita.'],
+['b2','Petikan cerpen: “Ibu menyalakan kompor, menuangkan minyak, lalu menggoreng telur.” Bentuk prosedurnya adalah…',['Nyalakan kompor, tuangkan minyak, lalu goreng telur.','Ibu sedang menggoreng telur.','Telur goreng sangat enak.','Mengapa Ibu menggoreng telur?'],'Prosedur memakai kalimat perintah yang berurutan.'],
+['b2','Langkah pertama meminjam buku di TBM (Taman Bacaan Masyarakat) umumnya adalah…',['mendaftar menjadi anggota','mengembalikan buku','membawa pulang buku','membaca di rumah'],'Peminjaman diawali dengan mendaftar sebagai anggota.'],
+['b2','Setelah selesai membaca buku pinjaman dari TBM, buku harus…',['dikembalikan tepat waktu','disimpan sendiri','dijual','dicoret-coret'],'Buku pinjaman dikembalikan sesuai batas waktu.'],
+['b2','Infografis adalah…',['penyajian informasi lewat perpaduan gambar, data, dan teks ringkas','cerita panjang tanpa gambar','puisi bergambar','daftar pustaka'],'Infografis menyajikan informasi secara visual agar mudah dipahami.'],
+['b2','Kalimat yang memuat kata kerja imperatif adalah…',['Tuangkan air ke dalam gelas.','Air dituangkan ke dalam gelas.','Ia menuangkan air.','Air tertuang dalam gelas.'],'Imperatif menyatakan perintah, tanpa subjek dan berbentuk kata kerja dasar.'],
+['b2','Kata yang menyatakan larangan dalam kalimat perintah adalah…',['jangan','harap','silakan','mohon'],'Jangan menyatakan larangan; harap, silakan, dan mohon menyatakan permintaan sopan.'],
+['b2','Contoh konjungsi temporal (waktu) adalah…',['sebelum, setelah, kemudian','karena, sebab','tetapi, namun','agar, supaya'],'Konjungsi temporal menunjukkan urutan waktu.'],
+['b2','Kalimat “… oven panas, masukkan adonan ke dalamnya.” dilengkapi…',['Setelah','Karena','Meskipun','Agar'],'Setelah menunjukkan urutan waktu: oven panas dulu, baru adonan dimasukkan.'],
+['b2','Kata “marinasi” (merendam bahan dalam bumbu) termasuk…',['istilah khusus bidang memasak','kosakata daerah','majas','singkatan'],'Kata teknis hanya dipakai pada bidang tertentu, di sini memasak.'],
+['b2','Istilah “katalog” biasa dipakai pada bidang…',['perpustakaan','pelayaran','kedokteran','pertambangan'],'Katalog adalah daftar buku di perpustakaan, jadi merupakan kata teknis perpustakaan.'],
+['b3','Teks rekon adalah teks yang…',['menceritakan kembali peristiwa atau pengalaman masa lalu secara berurutan','menggambarkan objek','memberi langkah kerja','menyampaikan pendapat dan argumen'],'Rekon berarti merekam ulang kejadian yang sudah terjadi.'],
+['b3','Struktur teks rekon adalah…',['orientasi, urutan peristiwa, reorientasi','tujuan, alat, langkah','identifikasi, deskripsi bagian','tesis, argumentasi, penegasan ulang'],'Rekon: orientasi, urutan peristiwa, dan reorientasi.'],
+['b3','Bagian yang memperkenalkan tokoh, waktu, dan tempat pada teks rekon disebut…',['orientasi','reorientasi','argumentasi','identifikasi'],'Orientasi adalah pembuka yang memberi gambaran awal peristiwa.'],
+['b3','Bagian penutup teks rekon yang berisi komentar atau kesimpulan disebut…',['reorientasi','orientasi','tesis','tujuan'],'Reorientasi bersifat opsional dan berisi komentar penutup.'],
+['b3','Bacalah: “Pada Sabtu pagi, kelas IX-B berkunjung ke museum. Mereka tiba pukul 08.00 dan disambut pemandu.” Pukul berapa mereka tiba?',['08.00','07.00','09.00','10.00'],'Informasi waktu tertulis jelas: pukul 08.00.'],
+['b3','Kalimat yang merupakan fakta adalah…',['Indonesia merdeka pada 17 Agustus 1945.','Menurutku, Indonesia negara terindah.','Mungkin Indonesia akan menjadi negara maju.','Sebaiknya kita bangga pada Indonesia.'],'Fakta dapat dibuktikan kebenarannya, misalnya lewat sejarah.'],
+['b3','Kalimat yang merupakan opini adalah…',['Menurut saya, museum itu sangat menarik.','Museum itu dibuka pukul 08.00.','Museum itu memiliki tiga lantai.','Museum itu berada di pusat kota.'],'Kata “menurut saya” dan “sangat menarik” menunjukkan penilaian pribadi.'],
+['b3','Kalimat yang merupakan asumsi (dugaan) adalah…',['Mungkin hujan turun karena langit mendung.','Hujan turun sejak pukul tiga.','Hujan membuat jalan menjadi basah.','Menurut saya hujan itu menyegarkan.'],'Kata “mungkin” menandai dugaan yang belum terbukti.'],
+['b3','Kata yang termasuk verba adalah…',['berkunjung','indah','kemarin','sangat'],'Berkunjung menyatakan tindakan; indah adalah adjektiva, kemarin keterangan waktu, sangat adverbia.'],
+['b3','Unsur kebahasaan teks rekon adalah…',['kalimat bermakna lampau, verba tindakan, dan konjungsi temporal','kalimat perintah dan larangan','majas perbandingan saja','pertanyaan retoris'],'Rekon bercerita tentang masa lalu secara berurutan.'],
+['b3','Kata keterangan waktu yang sering muncul dalam teks rekon adalah…',['kemarin, tadi pagi, keesokan harinya','nanti, besok','sedang, masih','jangan, harus'],'Keterangan waktu lampau menegaskan bahwa peristiwa sudah terjadi.']];
+Q.forEach((q,i)=>q.id=i);
+const C=[
+['b1','Teks deskripsi','Menggambarkan objek sehingga pembaca seolah melihat/merasakannya'],
+['b1','Struktur teks deskripsi','Identifikasi + deskripsi bagian'],
+['b1','Ide pokok','Gagasan utama paragraf (ada di kalimat utama)'],
+['b1','Kalimat pendukung','Kalimat yang menjelaskan atau mengembangkan ide pokok'],
+['b1','Sudut pandang objektif vs subjektif','Objektif: apa adanya. Subjektif: menyertakan perasaan penulis'],
+['b1','Simile','Perumpamaan, memakai bagai/seperti. Contoh: wajahnya bagai bulan'],
+['b1','Metafora','Perbandingan langsung tanpa kata pembanding. Contoh: kutu buku'],
+['b1','Personifikasi','Benda mati bertingkah seperti manusia. Contoh: angin membelai'],
+['b1','Hiperbola','Melebih-lebihkan. Contoh: tangisnya membanjiri kota'],
+['b1','Ironi','Sindiran dengan makna berlawanan'],
+['b1','Kosakata daerah','Kata dari bahasa daerah. Contoh: sampeyan (Jawa)'],
+['b1','Istilah asing','Punya padanan Indonesia. Download → unduh'],
+['b1','Konjungsi intrakalimat','Penghubung dalam kalimat: dan, karena, sehingga, tetapi'],
+['b1','Koherensi','Keterpaduan makna antarkalimat'],
+['b1','Struktur esai','Tesis → argumentasi → penegasan ulang'],
+['b2','Struktur teks prosedur','Tujuan → alat dan bahan → langkah-langkah'],
+['b2','Mengubah cerpen menjadi prosedur','Ambil kegiatan berurutan, buang dialog dan perasaan tokoh'],
+['b2','Langkah pertama pinjam buku di TBM','Mendaftar menjadi anggota'],
+['b2','Infografis','Gambar + data + teks ringkas'],
+['b2','Kata kerja imperatif','Perintah/larangan: tuangkan, aduk, jangan sentuh'],
+['b2','Konjungsi temporal','Penghubung waktu: sebelum, setelah, kemudian, lalu'],
+['b2','Kata teknis / istilah khusus','Kata khusus bidang tertentu. Contoh: katalog, marinasi'],
+['b3','Teks rekon','Menceritakan kembali peristiwa masa lalu secara berurutan'],
+['b3','Struktur teks rekon','Orientasi → urutan peristiwa → reorientasi'],
+['b3','Orientasi','Pengenalan tokoh, waktu, dan tempat'],
+['b3','Reorientasi','Penutup: komentar atau kesimpulan'],
+['b3','Fakta','Dapat dibuktikan kebenarannya'],
+['b3','Opini','Pendapat pribadi (menurut saya, sebaiknya)'],
+['b3','Asumsi','Dugaan yang belum terbukti (mungkin, barangkali)'],
+['b3','Verba','Kata kerja: berkunjung, membaca, berlari'],
+['b3','Unsur kebahasaan rekon','Kalimat lampau, verba tindakan, konjungsi temporal']];
+const B=[
+['Teks deskripsi menggambarkan objek agar pembaca seolah melihatnya',1],['Struktur teks deskripsi adalah tujuan, alat, dan langkah',0],['Ide pokok adalah gagasan utama dalam paragraf',1],
+['Kalimat pendukung berfungsi menjelaskan ide pokok',1],['“Dia kutu buku” adalah majas personifikasi',0],['“Angin membelai wajahku” adalah majas personifikasi',1],
+['Padanan kata “download” adalah “unggah”',0],['Koherensi adalah keterpaduan makna antarkalimat',1],['Struktur esai: tesis, argumentasi, penegasan ulang',1],
+['Langkah-langkah teks prosedur boleh disusun acak',0],['Kata kerja imperatif menyatakan perintah',1],['“Setelah” termasuk konjungsi temporal',1],
+['“Karena” termasuk konjungsi temporal',0],['Infografis memadukan gambar, data, dan teks ringkas',1],['Teks rekon menceritakan kembali pengalaman masa lalu',1],
+['Reorientasi berisi pengenalan tokoh dan tempat',0],['Fakta dapat dibuktikan kebenarannya',1],['Opini adalah pendapat pribadi',1],
+['“Mungkin besok hujan” adalah fakta',0],['“Berlari” termasuk verba',1],['Teks rekon umumnya memakai kalimat bermakna lampau',1],['“Sampeyan” adalah kosakata bahasa Sunda',0]];
+const MS=[['Jodohkan Majas',[['Personifikasi','Angin berbisik di telingaku'],['Hiperbola','Tangisnya membanjiri seluruh kota'],['Simile','Wajahnya bagai bulan purnama'],['Metafora','Dia kutu buku di kelas'],['Ironi','“Rajin sekali, baru bangun pukul sepuluh!”']]],
+['Jodohkan Struktur',[['Teks deskripsi','Identifikasi & deskripsi bagian'],['Teks prosedur','Tujuan, alat bahan, langkah'],['Teks rekon','Orientasi, peristiwa, reorientasi'],['Esai','Tesis, argumentasi, penegasan'],['Fakta','Dapat dibuktikan kebenarannya']]]];
+/* ===== SHELL ===== */
+const V=[['home','🏠','Home'],['sum','📝','Rangkuman'],['fc','🃏','Kartu'],['qz','🎯','Kuis'],['gm','🎮','Game']];
+function go(v){clearTimeout(timer);$('#nav').innerHTML=V.map(x=>`<button class="${x[0]==v?'on':''}" onclick="go('${x[0]}')"><span>${x[1]}</span>${x[2]}</button>`).join('');scrollTo(0,0);({home,sum,fc,qz,gm})[v]()}
+function theme(){const d=document.documentElement,dark=d.dataset.theme?d.dataset.theme=='dark':matchMedia('(prefers-color-scheme:dark)').matches;d.dataset.theme=dark?'light':'dark';$('#tg').textContent=dark?'🌙':'☀️'}
+if(matchMedia('(prefers-color-scheme:dark)').matches)$('#tg').textContent='☀️';
+const chips=f=>`<div class="chips"><button class="chip" onclick="${f}('all')">🎯 Semua</button>`+Object.entries(T).map(([k,v])=>`<button class="chip" onclick="${f}('${k}')">${v[0]} ${v[1]}</button>`).join('')+'</div>';
+$('#it').innerHTML='Halo, siapa namamu?'.split('').map((c,i)=>`<span style="animation-delay:${i*45}ms">${c==' '?'&nbsp;':c}</span>`).join('');
+'📖 ✍️ 🖋️ 🇮🇩 📚 ✨ 💡 🔤 📝 🎓'.split(' ').forEach((e,i)=>{const s=document.createElement('span');s.className='fl';s.textContent=e;s.style.cssText=`left:${(i*37+8)%92}%;top:${(i*53+6)%88}%;animation-delay:${-i}s`;$('#intro').prepend(s)});
+$('#nm').addEventListener('keydown',e=>{if(e.key=='Enter')start()});
+function start(){name=$('#nm').value.trim()||'Sahabat';try{localStorage.setItem('asasbn',name)}catch(e){}$('#intro').classList.add('out');setTimeout(()=>$('#intro').remove(),700);go('home')}
+/* ===== VIEWS ===== */
+function home(){app.innerHTML=`<section class="hero"><div class="by"><span class="av">R</span><span>oleh <b>Rizki</b></span></div>
+<h1>Latihan Asas Bahasa Indonesia Kelas 9 SMPN 49</h1><p class="mu" style="font-size:1.1rem">Halo, <b style="color:var(--ac)"></b> 👋 Siap menaklukkan ASAS? Pilih cara belajarmu.</p></section>
+<div class="stats"><div class="stat"><b>${P.q}</b>Skor kuis terbaik</div><div class="stat"><b>${P.k.length}/${C.length}</b>Kartu hafal</div><div class="stat"><b>${P.g}</b>Skor game terbaik</div></div>
+<div class="grid">${[['sum','📝','Rangkuman','Intisari seluruh kisi-kisi'],['fc','🃏','Flashcard','Balik kartu, hafalkan istilah'],['qz','🎯','Kuis','20 soal acak + penjelasan'],['gm','🎮','Game','Kilat Benar/Salah & Jodohkan']].map(x=>`<button class="pc" onclick="go('${x[0]}')"><span class="em">${x[1]}</span><b>${x[2]}</b><span class="mu">${x[3]}</span></button>`).join('')}</div>
+<h2 style="margin-top:28px">Materi ASAS</h2><div class="chips">${Object.values(T).map(v=>`<span class="chip">${v[0]} ${v[1]}</span>`).join('')}</div>`;
+app.querySelector('b[style]').textContent=name}
+function sum(){app.innerHTML='<h2>📝 Rangkuman Kisi-kisi</h2><p class="mu">Ketuk judul untuk membuka.</p>'+R.map((r,i)=>`<details ${i?'':'open'}><summary>${T[r[0]][0]} ${r[1]}</summary><ul>${r[2].map(t=>`<li>${t}</li>`).join('')}</ul></details>`).join('')}
+let F;
+function fc(){app.innerHTML='<h2>🃏 Flashcard</h2><p class="mu">Pilih materi, ketuk kartu untuk membaliknya.</p>'+chips('fcs')}
+function fcs(t){F={d:sh(C.map((c,i)=>[...c,i]).filter(c=>t=='all'||c[0]==t)),i:0};fcv()}
+function fcv(){if(F.i>=F.d.length){app.innerHTML=`<div class="q" style="text-align:center"><div class="big">🎉</div><h2>Semua kartu selesai!</h2><p class="mu">${P.k.length} dari ${C.length} kartu sudah kamu hafal.</p><button class="btn" onclick="fc()">Pilih materi lain</button></div>`;return}
+const c=F.d[F.i];app.innerHTML=`<div class="bar"><i style="width:${F.i/F.d.length*100}%"></i></div><span class="mu">${T[c[0]][0]} ${T[c[0]][1]} · ${F.i+1}/${F.d.length}</span>
+<div class="fc" onclick="this.classList.toggle('flip')"><div class="fi"><div class="fa">${c[1]}</div><div class="fa b">${c[2]}</div></div></div>
+<div class="row"><button class="btn g" onclick="fcn(0)">🔁 Belum hafal</button><button class="btn" onclick="fcn(1)">✅ Hafal</button></div>`}
+function fcn(ok){const c=F.d[F.i];if(ok&&!P.k.includes(c[3])){P.k.push(c[3]);save()}if(!ok)F.d.push(c);F.i++;fcv()}
+/* quiz */
+let Z;
+function qz(){app.innerHTML='<h2>🎯 Kuis Pilihan Ganda</h2><p class="mu">Hingga 20 soal acak per sesi, lengkap dengan penjelasan.</p>'+chips('qzs')}
+function qzs(t){Z={t,u:new Set()};qset()}
+function qset(){const p=Q.filter(q=>Z.t=='all'||q[0]==Z.t);let f=p.filter(q=>!Z.u.has(q.id));const rs=!f.length;if(rs){Z.u.clear();f=p}Z.l=sh(f).slice(0,20);Z.l.forEach(q=>Z.u.add(q.id));Z.m=Z.l;Z.nw=rs;qrun()}
+function qsame(){Z.l=sh(Z.m);Z.nw=0;qrun()}
+function qrun(){Z.i=0;Z.s=0;Z.w=[];Z.r=0;qzv()}
+function qdone(){if(!Z.r){Z.ms=Z.s;const n=Math.round(Z.s/Z.l.length*100);if(n>P.q){P.q=n;save()}
+if(Z.w.length){const mid=new Set(Z.m.map(q=>q.id)),pk=[];Z.w.forEach(w=>{const c=sh(Q.filter(q=>q[0]==w[0]&&q.id!=w.id&&!pk.includes(q))).sort((a,b)=>mid.has(a.id)-mid.has(b.id));pk.push(c[0]||w)});pk.forEach(q=>Z.u.add(q.id));Z.l=pk;Z.i=0;Z.s=0;Z.r=1;
+app.innerHTML=`<div class="q" style="text-align:center"><div class="big">📖</div><h2>${Z.w.length} soal masih salah</h2><p class="mu">Yuk latihan ${pk.length} soal serupa dari materi yang sama supaya makin paham.</p><button class="btn" onclick="qzv()">Mulai latihan serupa</button></div>`;return}}
+const mn=Z.m.length,n=Math.round(Z.ms/mn*100);
+app.innerHTML=`<div class="q" style="text-align:center"><div class="big">${n}</div><h2>${n>=80?'Mantap! 🎉':n>=60?'Hampir! Ayo ulang 💪':'Tetap semangat! 📚'}</h2><p class="mu">${Z.ms} benar dari ${mn} soal. Kuis terbaikmu: ${P.q}</p>${Z.r?`<p>📖 Latihan soal serupa: <b>${Z.s}/${Z.l.length}</b> benar</p>`:'<p>🌟 Tidak ada soal yang salah!</p>'}${Z.nw?'<p class="mu">Semua soal materi ini sudah pernah keluar, jadi diacak dari awal.</p>':''}<div class="row" style="justify-content:center;margin-top:12px"><button class="btn g" onclick="qsame()">🔁 Ulang soal sama</button><button class="btn" onclick="qset()">✨ Soal berbeda</button><button class="btn g" onclick="go('home')">🏁 Akhiri quiz</button></div></div>`}
+function qzv(){if(Z.i>=Z.l.length)return qdone();
+const q=Z.l[Z.i];Z.o=sh(q[2]);Z.a=0;app.innerHTML=`<div class="bar"><i style="width:${Z.i/Z.l.length*100}%"></i></div><div class="q"><span class="mu">${T[q[0]][0]} ${Z.r?'Latihan serupa':'Soal'} ${Z.i+1}/${Z.l.length}</span><h3 style="margin:.4em 0">${q[1]}</h3>${Z.o.map((o,i)=>`<button class="opt" onclick="qa(${i})">${o}</button>`).join('')}<div id="nx"></div></div>`}
+function qa(i){if(Z.a)return;Z.a=1;const q=Z.l[Z.i],c=q[2][0],ok=Z.o[i]==c;app.querySelectorAll('.opt').forEach((x,j)=>{if(Z.o[j]==c)x.classList.add('ok');else if(j==i)x.classList.add('no')});if(ok)Z.s++;else if(!Z.r)Z.w.push(q);$('#nx').innerHTML=`<div class="ex ${ok?'g':'r'}"><b>${ok?'✅ Benar!':'❌ Kurang tepat.'}</b> Jawaban: <b>${c}</b>.<br>${q[3]}</div><button class="btn" onclick="Z.i++;qzv()">${Z.i+1<Z.l.length?'Lanjut':'Selesai'}</button>`}
+/* games */
+function gm(){app.innerHTML=`<h2>🎮 Game</h2><div class="grid"><button class="pc" onclick="kl()"><span class="em">⚡</span><b>Kilat Benar/Salah</b><span class="mu">8 detik per soal, 3 nyawa. Rangkaian benar menambah skor!</span></button><button class="pc" onclick="mj(0)"><span class="em">🎭</span><b>Jodohkan Majas</b><span class="mu">Cocokkan majas dengan contohnya.</span></button><button class="pc" onclick="mj(1)"><span class="em">🧩</span><b>Jodohkan Struktur</b><span class="mu">Cocokkan jenis teks dengan strukturnya.</span></button></div>`}
+let G;
+function kl(){G={l:sh(B),i:0,n:3,s:0,t:0};klv()}
+function klv(){if(G.n<=0||G.i>=G.l.length){if(G.s>P.g){P.g=G.s;save()}app.innerHTML=`<div class="q" style="text-align:center"><div class="big">${G.s}</div><h2>${G.n>0?'Tamat! 🏆':'Nyawa habis 💔'}</h2><p class="mu">Skor terbaikmu: ${P.g}</p><button class="btn" onclick="kl()">Main lagi</button> <button class="btn g" onclick="gm()">Menu</button></div>`;return}
+const b=G.l[G.i];app.innerHTML=`<div class="row" style="justify-content:space-between"><b>⭐ ${G.s}</b><b>🔥 ${G.t}</b><b>${'❤️'.repeat(G.n)}</b></div><div class="tm"><i></i></div><div class="q"><h3 style="margin-top:0">${b[0]}</h3><div class="row"><button class="btn" style="flex:1" onclick="ka(1)">✅ Benar</button><button class="btn g" style="flex:1" onclick="ka(0)">❌ Salah</button></div><p id="fb" class="mu"></p></div>`;timer=setTimeout(()=>ka(-1),8000)}
+function ka(v){clearTimeout(timer);const b=G.l[G.i],ok=v==b[1];if(ok){G.s+=10+Math.min(G.t,5)*2;G.t++}else{G.n--;G.t=0}
+app.querySelectorAll('.btn').forEach(x=>x.disabled=true);$('#fb').innerHTML=(ok?'<b style="color:var(--ok)">Benar! 🎯</b>':'<b style="color:var(--no)">'+(v<0?'Waktu habis ⏰':'Kurang tepat')+'</b>')+' Pernyataan ini '+(b[1]?'<b>benar</b>':'<b>salah</b>')+'.';G.i++;timer=setTimeout(klv,1400)}
+let X;
+function mj(k){const m=MS[k][1];X={k,m,d:sh(m.map(a=>a[1])),sel:-1,ok:0,er:0};mjv()}
+function mjv(){app.innerHTML=`<h2>${MS[X.k][0]}</h2><p class="mu">Ketuk sisi kiri, lalu pasangannya di kanan. Salah: ${X.er}</p><div class="mg">${X.m.map((m,i)=>`<button id="a${i}" onclick="ms(${i})">${m[0]}</button><button id="b${i}" onclick="md(${i})">${X.d[i]}</button>`).join('')}</div>`}
+function ms(i){if(X.sel>=0)$('#a'+X.sel).classList.remove('sel');X.sel=i;$('#a'+i).classList.add('sel')}
+function md(j){if(X.sel<0)return;const i=X.sel,b=$('#b'+j);if(X.m[i][1]==X.d[j]){$('#a'+i).className='done';b.className='done';X.sel=-1;if(++X.ok==X.m.length)setTimeout(()=>{app.innerHTML=`<div class="q" style="text-align:center"><div class="big">${X.er?'👍':'🏆'}</div><h2>Selesai! Salah ${X.er}x</h2><button class="btn" onclick="mj(${X.k})">Ulangi</button> <button class="btn g" onclick="gm()">Menu</button></div>`},500)}else{X.er++;b.classList.add('sh');setTimeout(()=>b.classList.remove('sh'),400);$('.mu',app).textContent='Ketuk sisi kiri, lalu pasangannya di kanan. Salah: '+X.er}}
+</script></body></html>
